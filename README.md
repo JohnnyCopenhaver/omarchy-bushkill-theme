@@ -4,7 +4,9 @@ A dark, earthy theme for [Omarchy](https://omarchy.org), drawn from the woods, w
 
 Forest-shade backgrounds, cream clapboard text, golden-light accents, and moss, ember and creek-water colors. It ships with 22 photographs, each graded with the same muted "fine-art" look so they belong together.
 
-![Bushkill preview](preview.png)
+![Bushkill desktop with fastfetch and Neovim over the Bushkill Falls background](screenshot.png)
+
+![Bushkill backgrounds](preview.png)
 
 ## Installation
 
